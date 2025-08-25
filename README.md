@@ -9,8 +9,13 @@ This project focuses on performing **Exploratory Data Analysis (EDA)**, along wi
 - **Python**  
 - **Pandas** – for data manipulation and wrangling  
 - **NumPy** – for numerical computations  
-- **Matplotlib & Seaborn** – for visualizations  
-- **Jupyter Notebook / Google Colab** – interactive analysis environment  
+- **Matplotlib** – for visualizations  
+- **Jupyter Notebook** – interactive analysis environment  
+
+---
+
+## 📦 Dataset
+- **[Street Tree Data](https://www.kaggle.com/datasets/new-york-city/ny-2015-street-tree-census-tree-data)**  - Street tree data from the TreesCount! 2015 Street Tree Census, conducted by volunteers and staff organized by NYC Parks & Recreation and partner organizations. Tree data collected includes tree species, diameter and perception of health. Accompanying blockface data is available indicating status of data collection and data release citywide.
 
 ---
 
@@ -42,5 +47,3 @@ This project focuses on performing **Exploratory Data Analysis (EDA)**, along wi
 - Clear understanding of hidden trends and anomalies in the dataset.  
 
 ---
-
-## 📂 Project Structure  
